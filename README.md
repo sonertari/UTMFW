@@ -12,7 +12,7 @@ You can find a couple of screenshots on the [wiki](https://github.com/sonertari/
 
 ## Download
 
-UTMFW runs on amd64 and arm64 architectures. This version of UTMFW is released with the installation files in iso and img formats for the amd64 architecture.
+UTMFW runs on amd64 and arm64 architectures. So, the UTMFW project releases installation files in iso and img formats for those architectures.
 
 Amd64:
 
@@ -23,6 +23,16 @@ Amd64:
 - [utmfw80\_20261113\_amd64.img](https://drive.google.com/file/d/1YX5S0MyCLGAc2dbbTUWMPHOUFeR9FVSM/view?usp=sharing)
 	+ SHA256 checksum: 2b3b4a842cb84b86c0a726bca69cc0c3ba6ce0a3b4f247e755cc2fedbcd2c25e
 	+ Tested on bare hardware
+
+Arm64:
+
+- [utmfw80\_20261212\_arm64.iso](https://drive.google.com/file/d/1k7WxJo3CsWYG0nnnGwB_zUGob9VC5CZ_/view?usp=sharing)
+	+ SHA256 checksum: 5f9b88d4786918562dc5e4a0d5f49db70582865797d07fd3d58030d3d96ff84d
+	+ Tested on UTM for macOS
+
+- [utmfw80\_20261212\_arm64.img](https://drive.google.com/file/d/1fSrgz1-tJMMs8e2MXD_YZ9K_uNaL_327/view?usp=sharing)
+	+ SHA256 checksum: f253caa4eb09c759e06b7e41dbe69b66770afa3bea40a8353bd93ae3150532d2
+	+ Tested on Raspberry Pi 4 Model B
 
 Make sure the SHA256 checksums are correct.
 
@@ -266,6 +276,7 @@ The following are steps you can follow to build UTMFW yourself. Some of these st
 			+ nghttp3-cw
 			+ ngtcp2-cw
 			+ libevent-cw
+			+ e2guardian-cw
 			+ p3scan
 			+ smtp-gated: use the source tarball under ports/distfiles
 			+ imspector: use the source tarball under ports/distfiles
@@ -292,6 +303,7 @@ The following are steps you can follow to build UTMFW yourself. Some of these st
 		+ nghttp3-cw
 		+ ngtcp2-cw
 		+ libevent-cw
+		+ e2guardian-cw
 		+ p3scan
 		+ smtp-gated
 		+ imspector
@@ -304,6 +316,7 @@ The following are steps you can follow to build UTMFW yourself. Some of these st
 	+ Keep the links for the following packages, or update their versions
 		+ blacklists.tar.gz
 		+ clamavdb.tar.gz
+		+ e2guardian
 		+ imspector
 		+ p3scan
 		+ smtp-gated
